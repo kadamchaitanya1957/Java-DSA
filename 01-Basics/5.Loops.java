@@ -78,6 +78,23 @@ public class Loops{
         System.out.println("Sum of even numbers: " + evenSum);
         System.out.println("Sum of odd numbers: " + oddSum);
 
+        //q5   Write a program to display fibbonacci series 
+        
+          int f0=0;
+          int f1=1;
+          int sum=0;
+          System.out.println("Enter number of terms for series after(0,1..):");
+          int n = sc.nextInt();
+          System.out.println("0");
+          System.out.println("1");
+          for(int i=1; i<=n; i++)
+          {
+            sum = f0 + f1;
+            f0 = f1;
+            f1 = sum;
+            System.out.println(sum);
+          }
+
         sc.close();
     }
 }
