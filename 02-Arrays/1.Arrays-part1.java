@@ -1,5 +1,7 @@
 import java.util.*;
  public class Array {
+
+     
     public static int binarysearch(int a[],int find){
 
        //q1 Search for an element with binary search
@@ -18,28 +20,15 @@ import java.util.*;
            else{
              end = mid - 1;
            }
-           mid = (beg + end)/2;
+           mid = (beg + (end-beg))/2;
         }
        
         return -1;
     }
 
-    //q2 To reverse an array 
+   
 
-    public static void reverse( int a[]){
-        int first = 0;
-        int last = a.length - 1;
-        while(first < last){
-            int temp = a[last];
-            a[last] = a[first];
-            a[first] = temp;
-            first++;
-            last--;
-
-        }
-    }
-
-     // q3 Pairs in an array 
+     // q2 Pairs in an array 
 
      public static void pairs(int a[]){
         for(int i = 0; i < a.length; i++){
@@ -51,7 +40,7 @@ import java.util.*;
         }
      }
 
-     // q4  Print all subarrays find their individual sums, max sum and min sum.
+     // q3 Print all subarrays find their individual sums, max sum and min sum.
      //Brute force method
      
     public static void subarray(int a[]){
