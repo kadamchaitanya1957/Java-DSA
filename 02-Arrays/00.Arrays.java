@@ -47,24 +47,4 @@ public class Array0 {
           max = a[i]
             }
       }
-        
-
-
-  
-      
-
-    
-
-
-
-
-
-
-
-
-
-
-
-
-
 }
