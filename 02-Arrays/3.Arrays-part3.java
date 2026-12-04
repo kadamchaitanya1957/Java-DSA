@@ -41,4 +41,46 @@ class Solution {
     }
 }
 
+// Leetcode 136: Single number
+// Given a non-empty array of integers nums, every element appears twice except for one. Find that single one.
+// You must implement a solution with a linear runtime complexity and use only constant extra space.
+  
+// Example 1:
+// Input: nums = [2,2,1]
+// Output: 1
+class Solution {
+    public int singleNumber(int[] nums)
+     { int result = 0;
+     for(int num: nums){                       //x-or operation says 'a' xor 0 is a and 'a' xor 'a' is 0 
+        result = result ^ num;                 //  so if there is a number which does not have a duplicate then it will bee returned as the result 
+                                               // if it returns 0 it means there is no single number
+     }
+     return result;
+}
+}
+
+// Leetcode 217: Contains Duplicate
+// Given an integer array nums, return true if any value appears at least twice in the array, and return false if every element is distinct.
+
+// Example 1:
+// Input:
+// int[] nums = new int[]{1, 2, 3, 1};
+// Output: true
+// Explanation:
+// The element 1 occurs at the indices 0 and 3.
+
+class Solution {
+    public boolean containsDuplicate(int[] nums) {
+      Set<Integer> seen = new HashSet<>();
+for(int num : nums){
+       if (seen.contains(num))
+       {return true;
+       }
+       seen.add(num);
+      }
+      return false;
+}
+}
+
+
 
