@@ -48,3 +48,34 @@ public class Array0 {
             }
       }
 }
+        // In Java, an ArrayList is a resizable array found in the java.util package.
+        // Unlike standard arrays, it dynamically grows and shrinks as you add or remove elements.
+
+        // 1. Create an ArrayList of Strings
+        ArrayList<String> languages = new ArrayList<>();
+
+        // 2. ADD: Append elements (or insert at a specific index)
+        languages.add("Java");
+        languages.add("Python");
+        languages.add("C++");
+        languages.add(1, "JavaScript"); // Inserts at index 1, shifting others right
+        System.out.println("After add: " + languages); 
+        // Output: [Java, JavaScript, Python, C++]
+
+        // 3. GET: Retrieve an element by its index (0-based)
+        String secondLang = languages.get(1);
+        System.out.println("Element at index 1: " + secondLang); 
+        // Output: JavaScript
+
+        // 4. SET: Update/replace an existing element at a specific index
+        languages.set(2, "Go"); // Replaces "Python" with "Go"
+        System.out.println("After set: " + languages); 
+        // Output: [Java, JavaScript, Go, C++]
+
+        // 5. REMOVE: Delete an element by index OR by object value
+        languages.remove(3);           // Removes by index ("C++")
+        languages.remove("JavaScript"); // Removes by value
+        System.out.println("After remove: " + languages); 
+        // Output: [Java, Go]
+    }
+}
