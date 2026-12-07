@@ -48,8 +48,52 @@ public class Array0 {
             }
       }
 }
-        // In Java, an ArrayList is a resizable array found in the java.util package.
-        // Unlike standard arrays, it dynamically grows and shrinks as you add or remove elements.
+
+ // * =========================================================================
+ // * ARRAY vs. ARRAYLIST IN JAVA
+ // * =========================================================================
+ // * 
+ // * Primary Difference:
+ // *   An Array has a fixed size, whereas an ArrayList is dynamic and can 
+ // *   grow or shrink automatically as elements are added or removed.
+ // * 
+ // * Key Differences:
+ // *   • Size:
+ // *       - Array: Fixed. Must be specified upon creation and cannot change.
+ // *       - ArrayList: Dynamic. Automatically resizes itself at runtime.
+ // * 
+ // *   • Data Types:
+ // *       - Array: Supports both primitives (int, char) and objects.
+ // *       - ArrayList: Supports objects only; primitives require wrapper 
+ // *         classes (Integer, Character) via autoboxing.
+ // * 
+ // *   • Generics:
+ // *       - Array: Does not support generics.
+ // *       - ArrayList: Supports generics for compile-time type safety.
+ // * 
+ // *   • Dimensions:
+ // *       - Array: Can be single-dimensional or multi-dimensional (int[][]).
+ // *       - ArrayList: Single-dimensional only (can nest ArrayList<ArrayList<T>>).
+ // * 
+ // *   • Length / Size:
+ // *       - Array: Uses the .length field (e.g., arr.length).
+ // *       - ArrayList: Uses the .size() method (e.g., list.size()).
+ // * 
+ // *   • Access & Syntax:
+ // *       - Array: Uses square brackets [] (e.g., arr[0] = 5).
+ // *       - ArrayList: Uses built-in methods like .add(), .get(), and .remove().
+ // * 
+ // *   • Performance:
+ // *       - Array: Faster and uses less memory (direct access, no resizing overhead).
+ // *       - ArrayList: Slightly slower due to autoboxing and resizing copies.
+ // * 
+ // * When to Use Which:
+ // *   • Use an Array when you know the exact size ahead of time, need 
+ // *     multi-dimensional structures, or work with large primitive datasets.
+ // *   • Use an ArrayList when the size changes frequently or is unknown, and 
+ // *     you want built-in methods for easy insertion, deletion, and searching.
+ // * =========================================================================
+ // */
 
         // 1. Create an ArrayList of Strings
         ArrayList<String> languages = new ArrayList<>();
@@ -77,5 +121,8 @@ public class Array0 {
         languages.remove("JavaScript"); // Removes by value
         System.out.println("After remove: " + languages); 
         // Output: [Java, Go]
-    }
+
+
+
+}
 }
