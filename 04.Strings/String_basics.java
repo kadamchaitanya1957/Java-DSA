@@ -77,6 +77,7 @@ public class String_basics{
 // concatenation: strings vs stringbuilders
 
   // 1. Repeated concatenation using '+' with String (O(n^2) time)
+  
     long startString = System.nanoTime();
     String str = "";
     for (int i = 0; i < 10000; i++) {
@@ -84,11 +85,38 @@ public class String_basics{
     }
 
     // 2. Repeated appending using StringBuilder.append() (O(n) time)
+    
     StringBuilder sb = new StringBuilder();
     for (int i = 0; i < 10000; i++) {
       sb.append('a'); // Modifies the internal char[] buffer in place
     }
     String result = sb.toString();
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+// Anagrams : Two strings are anagrams if they contain the same characters with the same counts, even if the order differs.
+// Baisic way to approach will be arrange all elements in sorted order so all of them are aplhabetically arranged
+
+    String s1 = "silent";
+    String s2 = "listen";
+      if(s1.length() != s2.length()){
+         System.out.println("not an anagram");
+         return;
+      }
+
+      char[] chars1 = s1.toLowerCase().toCharArray();
+      char[] chars2 = s2.toLowercase().toCharArray();
+         Arrays.sort(chars1);
+         Arrays.sort(chars2);
+        for(int i = 0; i<chars1.length; i++){
+            if(chars1[i] != chars2[i] ){
+           System.out.println("not an anagram"); 
+           return;   
+            }
+        
+        }
+       System.out.println("valid anagram");
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
   
   
   
