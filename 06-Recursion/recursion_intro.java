@@ -91,3 +91,33 @@ public class Recursion {
         return binarySearch(arr, target, m + 1, e);
     }
 }
+
+// factorial of a number 
+public static int factorial(int n){
+     if (n<2){
+     return 1;
+     }
+     return n * factorial(n-1);
+ }
+
+// reverse a number
+// intialize int reverse = 0 in the main function first and pass it 
+public static int reverseNum(int n , int reverse){
+ if( n == 0){
+    return reverse;
+ }
+    return reverseNum( n/10, reverse * 10 + ( n % 10 ));
+}
+
+// sum of digits of a number 
+// intialize int sum = 0 in the main function first and then pass it
+public static int sumOfDigits(int n, int sum){
+    if( n == 0 ){
+        return sum;
+    }
+    return sumOfDigits( n/10, sum + (n % 10));
+}
+    
+    
+    
+
