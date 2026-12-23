@@ -12,6 +12,7 @@ public class Recursion {
         System.out.println(binarySearch(arr, 78, 0, arr.length - 1));
     }
 
+    
     // -------------------------------------------------------------------------
     // Core Recursion Notes (Call Stack & Memory)
     // - Recursion: A function calling itself.
